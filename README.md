@@ -4,10 +4,6 @@ Production website for **El Halfawy**, an architecture and general-contracting c
 
 **Live site:** <https://elhalfawy.com/>
 
-![Home page](https://github.com/user-attachments/assets/a4169a24-aa3a-4e34-bfd9-bc0f66972062)
-
-![Projects page](https://github.com/user-attachments/assets/760fc0b4-0ef1-4cbc-a92e-2733536b2db3)
-
 ---
 
 Production-ready React single-page site. Visual identity, copy and behaviour are unchanged from the original
