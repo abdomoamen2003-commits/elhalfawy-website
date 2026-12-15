@@ -1,4 +1,14 @@
-# El Halfawy — Architecture & General Contracting (website)
+# El Halfawy — Architecture & General Contracting
+
+Production website for **El Halfawy**, an architecture and general-contracting company in Egypt: company profile, services, projects, clients and a contact form.
+
+**Live site:** <https://elhalfawy.com/>
+
+![Home page](screenshot-home.jpg)
+
+![Projects page](screenshot-projects.jpg)
+
+---
 
 Production-ready React single-page site. Visual identity, copy and behaviour are unchanged from the original
 single-file build; the code base is now a real, maintainable project and loads far faster.
@@ -85,3 +95,7 @@ correct `key`s, in-app 404 page, `lang`, meta description, theme colour, favicon
 * The contact form posts to **formsubmit.co** using the company e-mail (as before). The first submission triggers FormSubmit's
   one-time activation e-mail. To hide the address from page source, create a FormSubmit alias and put it in `siteConfig.email`.
 * Google Maps is embedded without an API key (no secret in the front-end).
+
+## Related
+
+* [elhalfawy-static-build](https://github.com/abdomoamen2003-commits/elhalfawy-static-build) — the earlier single-file static build that this React project replaced.
